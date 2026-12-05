@@ -1,0 +1,4 @@
+Flask>=3.0,<4.0
+Pillow>=10.0
+tensorflow>=2.20,<2.21
+scikit-learn>=1.6,<2.0
